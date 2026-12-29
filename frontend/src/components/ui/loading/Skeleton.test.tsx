@@ -32,7 +32,7 @@ describe('Skeleton', () => {
     const rows = container.querySelectorAll('.list-skeleton-row')
     expect(rows).toHaveLength(3)
     expect(rows[0].querySelectorAll('.skeleton-line')).toHaveLength(3)
-    expect(rows[0].querySelector('.list-skeleton-avatar')).toHaveStyle({ borderRadius: 'var(--radius-sm)' })
+    expect(rows[0].querySelector<HTMLElement>('.list-skeleton-avatar')?.style.borderRadius).toBe('var(--radius-sm)')
   })
 
   it('should leave the avatar out when asked', () => {

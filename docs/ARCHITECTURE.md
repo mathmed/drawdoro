@@ -11,7 +11,7 @@ follow.
 | Layer | Technology |
 |---|---|
 | Backend API | FastAPI + Python 3.14 |
-| Frontend | React 18 + Vite + TypeScript |
+| Frontend | React 19 + Vite + TypeScript |
 | Canvas | tldraw |
 | State | Zustand |
 | Docs | @uiw/react-md-editor |
